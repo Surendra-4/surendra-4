@@ -29,3 +29,6 @@ I'm currently open to:
 • Research collaborations in LLMs, retrieval, and multimodal AI
 
 Always happy to connect with people building ambitious AI systems.
+
+
+Contact me at saisurendra.patthigulla@gmail.com
