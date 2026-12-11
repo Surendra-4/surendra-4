@@ -1,7 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/plate-dark.svg">
-  <img src="assets/plate-light.svg" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of my work from 2025 to 2026: NIT Rourkela, VectorFlow-RAG, VeriPura, IIIT Hyderabad, IIT Goa, AutomationBench Verified, the LLM-judge pipeline and ShellBench.">
-</picture>
+<img src="assets/plate-light.svg#gh-light-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of my work from 2025 to 2026: NIT Rourkela, VectorFlow-RAG, VeriPura, IIIT Hyderabad, IIT Goa, AutomationBench Verified, the LLM-judge pipeline and ShellBench.">
+<img src="assets/plate-dark.svg#gh-dark-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of my work from 2025 to 2026: NIT Rourkela, VectorFlow-RAG, VeriPura, IIIT Hyderabad, IIT Goa, AutomationBench Verified, the LLM-judge pipeline and ShellBench.">
 
 I work at Parsewave, where I test AI agents and check the graders that score them. I also build retrieval systems and Python backends, from the data pipeline to deployment.
 
@@ -12,13 +10,15 @@ I work at Parsewave, where I test AI agents and check the graders that score the
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Surendra-4/vectorflow-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vectorflow-dark.svg"><img src="assets/vectorflow-light.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></picture></a>
+      <a href="https://github.com/Surendra-4/vectorflow-rag#gh-light-mode-only"><img src="assets/vectorflow-light.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></a>
+      <a href="https://github.com/Surendra-4/vectorflow-rag#gh-dark-mode-only"><img src="assets/vectorflow-dark.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></a>
       <h3><a href="https://github.com/Surendra-4/vectorflow-rag">VectorFlow-RAG</a></h3>
       <p>A RAG platform I built on my own, from the UI to the database.</p>
       <p><a href="https://github.com/Surendra-4/vectorflow-rag"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://vectorflow-rag.vercel.app"><b>Live demo</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Surendra-4/veripura-system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/veripura-dark.svg"><img src="assets/veripura-light.svg" width="100%" alt="Five records joined in a chain. Each record carries the hash of the one before it. The newest is gold."></picture></a>
+      <a href="https://github.com/Surendra-4/veripura-system#gh-light-mode-only"><img src="assets/veripura-light.svg" width="100%" alt="Five records joined in a chain. Each record carries the hash of the one before it. The newest is gold."></a>
+      <a href="https://github.com/Surendra-4/veripura-system#gh-dark-mode-only"><img src="assets/veripura-dark.svg" width="100%" alt="Five records joined in a chain. Each record carries the hash of the one before it. The newest is gold."></a>
       <h3><a href="https://github.com/Surendra-4/veripura-system">VeriPura</a></h3>
       <p>A document-verification platform for food supply-chain compliance.</p>
       <p><a href="https://github.com/Surendra-4/veripura-system"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://veripura-system.vercel.app"><b>Live demo</b></a></p>
