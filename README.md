@@ -34,11 +34,9 @@ I work at Parsewave, where I test AI agents and check the graders that score the
 
 Parsewave is a training-data and evaluation lab for frontier AI. My work there:
 
-| Work | What I did | Size |
-|---|---|---|
-| [ShellBench](https://arxiv.org/abs/2611.32946) | I am a co-author. It runs agent tasks in Docker environments across models and agent harnesses. | 100 tasks, 12 LLMs, 5 harnesses, 53,100 rollouts |
-| AutomationBench Verified | I audited Zapier's AutomationBench, a set of business-workflow agent tasks. The flawed checks were repaired and released. | 600 tasks audited, 206 with serious flaws |
-| LLM-judge grading pipeline | I hardened the pipeline that scores model-graded tasks. | 511 tests in CI |
+- **ShellBench** ([arXiv:2611.32946](https://arxiv.org/abs/2611.32946)). I am a co-author. It has 100 agent tasks in Docker environments, run on 12 LLMs across 5 agent harnesses. That is 53,100 rollouts in total.
+- **AutomationBench Verified.** I audited Zapier's AutomationBench, 600 business-workflow agent tasks. 206 of them had serious flaws in their checks. All were repaired and released.
+- **LLM-judge grading pipeline.** I hardened the pipeline that scores model-graded tasks. It runs under a 511-test suite in CI.
 
 ## Research
 
