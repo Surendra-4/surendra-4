@@ -38,6 +38,11 @@ Parsewave is a training-data and evaluation lab for frontier AI. My work there:
 - **AutomationBench Verified.** I audited Zapier's AutomationBench, 600 business-workflow agent tasks. 206 of them had serious flaws in their checks. All were repaired and released.
 - **LLM-judge grading pipeline.** I hardened the pipeline that scores model-graded tasks. It runs under a 511-test suite in CI.
 
+<img src="assets/audit-light.svg#gh-light-mode-only" width="100%" alt="A field of 600 points, one for each AutomationBench task. The first 206 are ringed: those tasks had flawed checks, and all were repaired.">
+<img src="assets/audit-dark.svg#gh-dark-mode-only" width="100%" alt="A field of 600 points, one for each AutomationBench task. The first 206 are ringed: those tasks had flawed checks, and all were repaired.">
+
+*The AutomationBench audit. Each point is one task. The ringed ones are the 206 that had flawed checks.*
+
 ## Research
 
 - **IIT Goa.** Image restoration. I reproduced DnCNN, DRUNet and Restormer in PyTorch to their published scores. Then I designed a small feature-fusion step that adds +0.53 dB PSNR at almost no extra compute.
