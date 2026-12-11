@@ -1,5 +1,5 @@
-<img src="assets/plate-light.svg#gh-light-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of my work from 2025 to 2026: NIT Rourkela, VeriPura, IIIT Hyderabad, IIT Goa and Parsewave, with ShellBench and AutomationBench Verified branching from Parsewave.">
-<img src="assets/plate-dark.svg#gh-dark-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of my work from 2025 to 2026: NIT Rourkela, VeriPura, IIIT Hyderabad, IIT Goa and Parsewave, with ShellBench and AutomationBench Verified branching from Parsewave.">
+<img src="assets/plate-light.svg#gh-light-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of where I have worked from 2025 to 2026: NIT Rourkela, VeriPura, IIIT Hyderabad, IIT Goa and Parsewave, where I am now. A dotted line runs on to an open star marked with a question mark.">
+<img src="assets/plate-dark.svg#gh-dark-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of where I have worked from 2025 to 2026: NIT Rourkela, VeriPura, IIIT Hyderabad, IIT Goa and Parsewave, where I am now. A dotted line runs on to an open star marked with a question mark.">
 
 I work at Parsewave, where I test AI agents and check the graders that score them. I also build retrieval systems and Python backends, from the data pipeline to deployment.
 
@@ -35,13 +35,14 @@ I work at Parsewave, where I test AI agents and check the graders that score the
 Parsewave is a training-data and evaluation lab for frontier AI. My work there:
 
 - **ShellBench** ([arXiv:2611.32946](https://arxiv.org/abs/2611.32946)). I am a co-author. It has 100 agent tasks in Docker environments, run on 12 LLMs across 5 agent harnesses. That is 53,100 rollouts in total.
-- **AutomationBench Verified.** I audited Zapier's AutomationBench, 600 business-workflow agent tasks. 206 of them had serious flaws in their checks. All were repaired and released.
-- **LLM-judge grading pipeline.** I hardened the pipeline that scores model-graded tasks. It runs under a 511-test suite in CI.
+- **AutomationBench Verified.** I worked with the team that audited Zapier's AutomationBench, 600 business-workflow agent tasks. The audit found serious flaws in the checks of 206 tasks. All were repaired and released.
 
-<img src="assets/audit-light.svg#gh-light-mode-only" width="100%" alt="A field of 600 points, one for each AutomationBench task. The first 206 are ringed: those tasks had flawed checks, and all were repaired.">
-<img src="assets/audit-dark.svg#gh-dark-mode-only" width="100%" alt="A field of 600 points, one for each AutomationBench task. The first 206 are ringed: those tasks had flawed checks, and all were repaired.">
+## Project timeline
 
-*The AutomationBench audit. Each point is one task. The ringed ones are the 206 that had flawed checks.*
+<img src="assets/timeline-light.svg#gh-light-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, VectorFlow-RAG, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, and ShellBench.">
+<img src="assets/timeline-dark.svg#gh-dark-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, VectorFlow-RAG, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, and ShellBench.">
+
+*A line is a stretch of months. A single star is a date. From the left: fatigue detection at NIT Rourkela, VectorFlow-RAG, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, and the ShellBench paper in gold.*
 
 ## Research
 
