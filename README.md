@@ -42,7 +42,7 @@ Parsewave is a training-data and evaluation lab for frontier AI. My work there:
 <img src="assets/timeline-light.svg#gh-light-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, VectorFlow-RAG, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, and ShellBench.">
 <img src="assets/timeline-dark.svg#gh-dark-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, VectorFlow-RAG, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, and ShellBench.">
 
-*A line is a stretch of months. A single star is a date. From the left: fatigue detection at NIT Rourkela, VectorFlow-RAG, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, and the ShellBench paper in gold.*
+*A line is a stretch of months. A single star is a date. From the left: fatigue detection at NIT Rourkela, VectorFlow-RAG, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, and ShellBench, which ends in gold.*
 
 ## Research
 
