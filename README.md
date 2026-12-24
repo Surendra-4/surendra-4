@@ -10,11 +10,11 @@ I work at Parsewave, where I test AI agents and check the graders that score the
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Surendra-4/vectorflow-rag#gh-light-mode-only"><img src="assets/vectorflow-light.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></a>
-      <a href="https://github.com/Surendra-4/vectorflow-rag#gh-dark-mode-only"><img src="assets/vectorflow-dark.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></a>
-      <h3><a href="https://github.com/Surendra-4/vectorflow-rag">VectorFlow-RAG</a></h3>
+      <a href="https://github.com/Surendra-4/rag-observatory#gh-light-mode-only"><img src="assets/rag-observatory-light.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></a>
+      <a href="https://github.com/Surendra-4/rag-observatory#gh-dark-mode-only"><img src="assets/rag-observatory-dark.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></a>
+      <h3><a href="https://github.com/Surendra-4/rag-observatory">The RAG Observatory</a></h3>
       <p>A RAG platform I built on my own, from the UI to the database.</p>
-      <p><a href="https://github.com/Surendra-4/vectorflow-rag"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://vectorflow-rag.vercel.app"><b>Live demo</b></a></p>
+      <p><a href="https://github.com/Surendra-4/rag-observatory"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://rag-observatory.vercel.app"><b>Live demo</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Surendra-4/veripura-system#gh-light-mode-only"><img src="assets/veripura-light.svg" width="100%" alt="Five records joined in a chain. Each record carries the hash of the one before it. The newest is gold."></a>
@@ -26,7 +26,7 @@ I work at Parsewave, where I test AI agents and check the graders that score the
   </tr>
 </table>
 
-**VectorFlow-RAG** mixes BM25 with dense vectors and merges them with Reciprocal Rank Fusion. A cross-encoder then reranks the results. ChromaDB and FAISS sit behind one interface. It has a FastAPI backend, a Next.js front end and 1,000+ automated tests. In my FAISS benchmarks, HNSW served 100k vectors at p95 0.14 ms.
+**The RAG Observatory** mixes BM25 with dense vectors and merges them with Reciprocal Rank Fusion. A cross-encoder then reranks the results. ChromaDB and FAISS sit behind one interface. It has a FastAPI backend, a Next.js front end and 1,000+ automated tests. In my FAISS benchmarks, HNSW served 100k vectors at p95 0.14 ms.
 
 **VeriPura** reads PDFs, images and CSVs with OCR and scores each document for fraud risk. Every check goes into a tamper-evident, hash-chained record that anyone can look up. It runs on FastAPI and PostgreSQL, with JWT and Google OAuth2 login, on Docker and NGINX on a cloud VM.
 
@@ -39,10 +39,10 @@ Parsewave is a training-data and evaluation lab for frontier AI. My work there:
 
 ## Project timeline
 
-<img src="assets/timeline-light.svg#gh-light-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, VectorFlow-RAG in two stretches, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, AutomationBench Verified, and ShellBench.">
-<img src="assets/timeline-dark.svg#gh-dark-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, VectorFlow-RAG in two stretches, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, AutomationBench Verified, and ShellBench.">
+<img src="assets/timeline-light.svg#gh-light-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, the RAG Observatory in two stretches, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, AutomationBench Verified, and ShellBench.">
+<img src="assets/timeline-dark.svg#gh-dark-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, the RAG Observatory in two stretches, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, AutomationBench Verified, and ShellBench.">
 
-*Each line is a stretch of months. VectorFlow-RAG has two, joined by dots. From the left: fatigue detection at NIT Rourkela, VectorFlow-RAG, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, AutomationBench Verified, and ShellBench, which ends in gold.*
+*Each line is a stretch of months. The RAG Observatory has two, joined by dots. From the left: fatigue detection at NIT Rourkela, the RAG Observatory, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, AutomationBench Verified, and ShellBench, which ends in gold.*
 
 ## Research
 
