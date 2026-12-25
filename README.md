@@ -1,7 +1,7 @@
 <img src="assets/plate-light.svg#gh-light-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of where I have worked from 2025 to 2026: NIT Rourkela, VeriPura, IIIT Hyderabad, IIT Goa and Parsewave, where I am now. A dotted line runs on to an open star marked with a question mark.">
 <img src="assets/plate-dark.svg#gh-dark-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of where I have worked from 2025 to 2026: NIT Rourkela, VeriPura, IIIT Hyderabad, IIT Goa and Parsewave, where I am now. A dotted line runs on to an open star marked with a question mark.">
 
-I build RL environments and evals for AI agents at Parsewave. This page has the public part of that work, and the things I build outside it.
+Hi, I'm Surendra. My day job is building RL environments and evals for AI agents at Parsewave, and most of that work stays inside the company. On the side I build things like a site for learning RAG and a few tasks for testing agents.
 
 [LinkedIn](https://www.linkedin.com/in/sai-surendra-ai/) &nbsp;·&nbsp; [X @initlayers](https://x.com/initlayers) &nbsp;·&nbsp; [ShellBench on arXiv](https://arxiv.org/abs/2611.32946) &nbsp;·&nbsp; [Email](mailto:saisurendra.patthigulla@gmail.com)
 
