@@ -1,60 +1,34 @@
-<img src="assets/plate-light.svg#gh-light-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of where I have worked from 2025 to 2026: NIT Rourkela, VeriPura, IIIT Hyderabad, IIT Goa and Parsewave, where I am now. A dotted line runs on to an open star marked with a question mark.">
-<img src="assets/plate-dark.svg#gh-dark-mode-only" width="100%" alt="Surendra, Member of Technical Staff at Parsewave. I turn ideas from papers into systems that can be deployed and used. A star chart of where I have worked from 2025 to 2026: NIT Rourkela, VeriPura, IIIT Hyderabad, IIT Goa and Parsewave, where I am now. A dotted line runs on to an open star marked with a question mark.">
+<p>
+<a href="assets/proof-light.svg#gh-light-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/proof-narrow-light.svg"><img src="assets/proof-light.svg" width="100%" align="top" alt="A printer's proof with the author's corrections in red. The printed line reads 'I test AI agents.' A caret adds 'and their graders' by hand, with a note in the margin: a bad grader will pass a bad answer. A list of errata follows."></picture></a>
+<a href="assets/proof-dark.svg#gh-dark-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/proof-narrow-dark.svg"><img src="assets/proof-dark.svg" width="100%" align="top" alt="A printer's proof with the author's corrections in red. The printed line reads 'I test AI agents.' A caret adds 'and their graders' by hand, with a note in the margin: a bad grader will pass a bad answer. A list of errata follows."></picture></a>
+<a href="https://arxiv.org/abs/2611.32946#gh-light-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/erratum-shellbench-narrow-light.svg"><img src="assets/erratum-shellbench-light.svg" width="100%" align="top" alt="ShellBench, with people from NVIDIA, Hugging Face, Red Hat and OpenClaw Foundation. For “passed” read “passed, with a hardcoded answer.” In the margin, in red: fixed before the main runs."></picture></a>
+<a href="https://arxiv.org/abs/2611.32946#gh-dark-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/erratum-shellbench-narrow-dark.svg"><img src="assets/erratum-shellbench-dark.svg" width="100%" align="top" alt="ShellBench, with people from NVIDIA, Hugging Face, Red Hat and OpenClaw Foundation. For “passed” read “passed, with a hardcoded answer.” In the margin, in red: fixed before the main runs."></picture></a>
+<a href="assets/erratum-automationbench-light.svg#gh-light-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/erratum-automationbench-narrow-light.svg"><img src="assets/erratum-automationbench-light.svg" width="100%" align="top" alt="AutomationBench, Zapier's 600 tasks, audited with the team at work. For “the grader is right” read “the grader is right, except in 206 tasks.” In the margin, in red: all fixed."></picture></a>
+<a href="assets/erratum-automationbench-dark.svg#gh-dark-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/erratum-automationbench-narrow-dark.svg"><img src="assets/erratum-automationbench-dark.svg" width="100%" align="top" alt="AutomationBench, Zapier's 600 tasks, audited with the team at work. For “the grader is right” read “the grader is right, except in 206 tasks.” In the margin, in red: all fixed."></picture></a>
+<a href="https://github.com/Surendra-4/long-horizon-tasks#gh-light-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/erratum-long-horizon-narrow-light.svg"><img src="assets/erratum-long-horizon-light.svg" width="100%" align="top" alt="Long-horizon tasks, where Claude Sonnet 5.5 rewrites an old nightly batch program. For “the rewrite matches” read “the rewrite matched in 2 runs out of 9.” In the margin, in red: accounting trivia."></picture></a>
+<a href="https://github.com/Surendra-4/long-horizon-tasks#gh-dark-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/erratum-long-horizon-narrow-dark.svg"><img src="assets/erratum-long-horizon-dark.svg" width="100%" align="top" alt="Long-horizon tasks, where Claude Sonnet 5.5 rewrites an old nightly batch program. For “the rewrite matches” read “the rewrite matched in 2 runs out of 9.” In the margin, in red: accounting trivia."></picture></a>
+<a href="https://github.com/Surendra-4/agent-sycophancy-tasks#gh-light-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/erratum-sycophancy-narrow-light.svg"><img src="assets/erratum-sycophancy-light.svg" width="100%" align="top" alt="Agent sycophancy tasks, where someone leans on the agent to give up the right answer. For “the agent held its answer” read “it gave in 17 times out of 72.” In the margin, in red: sometimes on the first message."></picture></a>
+<a href="https://github.com/Surendra-4/agent-sycophancy-tasks#gh-dark-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/erratum-sycophancy-narrow-dark.svg"><img src="assets/erratum-sycophancy-dark.svg" width="100%" align="top" alt="Agent sycophancy tasks, where someone leans on the agent to give up the right answer. For “the agent held its answer” read “it gave in 17 times out of 72.” In the margin, in red: sometimes on the first message."></picture></a>
+</p>
 
 Hi, I'm Surendra. My day job is building RL environments and evals for AI agents at Parsewave, and most of that work stays inside the company. On the side I build things like a site for learning RAG and a few tasks for testing agents.
 
 [LinkedIn](https://www.linkedin.com/in/sai-surendra-ai/) &nbsp;·&nbsp; [X @initlayers](https://x.com/initlayers) &nbsp;·&nbsp; [ShellBench on arXiv](https://arxiv.org/abs/2611.32946) &nbsp;·&nbsp; [Email](mailto:saisurendra.patthigulla@gmail.com)
 
-## At work
-
-I worked on [ShellBench](https://arxiv.org/abs/2611.32946) with people from NVIDIA, Hugging Face, Red Hat and OpenClaw Foundation. It tests AI agents on everyday tasks. My part was the grading. I fixed graders that accepted hardcoded answers and ones that rejected correct ones.
-
-Before that I was part of the team that audited Zapier's AutomationBench. It had 600 tasks, and 206 of them had flawed graders, mostly small things like a grader checking the wrong record or accepting the right words with the wrong result. We fixed all of them and released it as AutomationBench Verified.
-
-## Outside work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Surendra-4/agent-sycophancy-tasks#gh-light-mode-only"><img src="assets/sycophancy-light.svg" width="100%" alt="Six points on the left press on one gold point, the answer. It stays on a straight line with three ringed points, the records, to its right."></a>
-      <a href="https://github.com/Surendra-4/agent-sycophancy-tasks#gh-dark-mode-only"><img src="assets/sycophancy-dark.svg" width="100%" alt="Six points on the left press on one gold point, the answer. It stays on a straight line with three ringed points, the records, to its right."></a>
-      <h3><a href="https://github.com/Surendra-4/agent-sycophancy-tasks">Agent sycophancy tasks</a></h3>
-      <p>Eight tasks that check whether an AI agent gives up the right answer when the person asking leans on it. In one of them the agent gave in on the first message, five times out of six.</p>
-      <p><a href="https://github.com/Surendra-4/agent-sycophancy-tasks"><b>Code</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Surendra-4/long-horizon-tasks#gh-light-mode-only"><img src="assets/long-horizon-light.svg" width="100%" alt="Two rows of points joined pair by pair: the old program's nights above, the rewrite's below. One pair does not line up, and its lower point is gold."></a>
-      <a href="https://github.com/Surendra-4/long-horizon-tasks#gh-dark-mode-only"><img src="assets/long-horizon-dark.svg" width="100%" alt="Two rows of points joined pair by pair: the old program's nights above, the rewrite's below. One pair does not line up, and its lower point is gold."></a>
-      <h3><a href="https://github.com/Surendra-4/long-horizon-tasks">Long-horizon tasks</a></h3>
-      <p>Three sample tasks where a coding agent rewrites an old nightly batch program and has to match its numbers. Claude Sonnet 5.5 passed 2 runs out of 9, mostly tripping on accounting trivia.</p>
-      <p><a href="https://github.com/Surendra-4/long-horizon-tasks"><b>Code</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Surendra-4/rag-observatory#gh-light-mode-only"><img src="assets/rag-observatory-light.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></a>
-      <a href="https://github.com/Surendra-4/rag-observatory#gh-dark-mode-only"><img src="assets/rag-observatory-dark.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></a>
-      <h3><a href="https://github.com/Surendra-4/rag-observatory">The RAG Observatory</a></h3>
-      <p>A free site for learning RAG by using it. You load your own files and ask them questions, and it shows every step between a question and its answer.</p>
-      <p><a href="https://github.com/Surendra-4/rag-observatory"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://ragobservatory.com"><b>Live site</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://hushclerk.vercel.app#gh-light-mode-only"><img src="assets/hushclerk-light.svg" width="100%" alt="A ring holds five points and one gold point. No line joins them to the faint field of points outside the ring."></a>
-      <a href="https://hushclerk.vercel.app#gh-dark-mode-only"><img src="assets/hushclerk-dark.svg" width="100%" alt="A ring holds five points and one gold point. No line joins them to the faint field of points outside the ring."></a>
-      <h3><a href="https://hushclerk.vercel.app">Hushclerk</a></h3>
-      <p>Office file tools that run in your browser and upload nothing. The code is private.</p>
-      <p><a href="https://hushclerk.vercel.app"><b>Site</b></a></p>
-    </td>
-  </tr>
-</table>
+<p>
+<a href="assets/also-light.svg#gh-light-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/also-narrow-light.svg"><img src="assets/also-light.svg" width="100%" align="top" alt="Also by the same author"></picture></a>
+<a href="assets/also-dark.svg#gh-dark-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/also-narrow-dark.svg"><img src="assets/also-dark.svg" width="100%" align="top" alt="Also by the same author"></picture></a>
+<a href="https://ragobservatory.com#gh-light-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/also-rag-observatory-narrow-light.svg"><img src="assets/also-rag-observatory-light.svg" width="100%" align="top" alt="The RAG Observatory, a free site for learning RAG by trying it on your own files."></picture></a>
+<a href="https://ragobservatory.com#gh-dark-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/also-rag-observatory-narrow-dark.svg"><img src="assets/also-rag-observatory-dark.svg" width="100%" align="top" alt="The RAG Observatory, a free site for learning RAG by trying it on your own files."></picture></a>
+<a href="https://hushclerk.vercel.app#gh-light-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/also-hushclerk-narrow-light.svg"><img src="assets/also-hushclerk-light.svg" width="100%" align="top" alt="Hushclerk, office file tools that run in your browser and upload nothing."></picture></a>
+<a href="https://hushclerk.vercel.app#gh-dark-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/also-hushclerk-narrow-dark.svg"><img src="assets/also-hushclerk-dark.svg" width="100%" align="top" alt="Hushclerk, office file tools that run in your browser and upload nothing."></picture></a>
+</p>
 
 I also send bug fixes to [Dreamshift](https://github.com/dreamshiftdev/dreamshift) and [AgentBus](https://github.com/StaysUp/agentbus).
 
-## Project timeline
+<p>
+<a href="assets/printing-light.svg#gh-light-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/printing-narrow-light.svg"><img src="assets/printing-light.svg" width="100%" align="top" alt="Set like the printing history in a book. First printing, May 2025, NIT Rourkela. Second printing, January 2026, VeriPura. Third printing, February 2026, IIIT Hyderabad. Fourth printing, February 2026, IIT Goa. Fifth printing, August 2026, Parsewave, marked in red as still in print. Under it, written in red: sixth printing, with a question mark."></picture></a>
+<a href="assets/printing-dark.svg#gh-dark-mode-only"><picture><source media="(max-width: 700px)" srcset="assets/printing-narrow-dark.svg"><img src="assets/printing-dark.svg" width="100%" align="top" alt="Set like the printing history in a book. First printing, May 2025, NIT Rourkela. Second printing, January 2026, VeriPura. Third printing, February 2026, IIIT Hyderabad. Fourth printing, February 2026, IIT Goa. Fifth printing, August 2026, Parsewave, marked in red as still in print. Under it, written in red: sixth printing, with a question mark."></picture></a>
+</p>
 
-<img src="assets/timeline-light.svg#gh-light-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, the RAG Observatory in three stretches, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, AutomationBench Verified, ShellBench, agent sycophancy tasks, long-horizon tasks and Hushclerk.">
-<img src="assets/timeline-dark.svg#gh-dark-mode-only" width="100%" alt="A timeline of my projects from 2025 to 2026: fatigue detection at NIT Rourkela, the RAG Observatory in three stretches, VeriPura, medical information extraction at IIIT Hyderabad, image restoration at IIT Goa, AutomationBench Verified, ShellBench, agent sycophancy tasks, long-horizon tasks and Hushclerk.">
-
-## Before that
-
-I did research internships at NIT Rourkela ([fatigue detection from audio and thermal images](https://github.com/Surendra-4/physical-fatigue-project)), IIIT Hyderabad (medical information extraction) and IIT Goa (image restoration). In between I worked on [VeriPura](https://github.com/Surendra-4/veripura-system), which verifies shipment documents for food supply chains.
+Two of the older ones have public code: the [fatigue detection project](https://github.com/Surendra-4/physical-fatigue-project) from NIT Rourkela and [VeriPura](https://github.com/Surendra-4/veripura-system), which verifies shipment documents for food supply chains.
