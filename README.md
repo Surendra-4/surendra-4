@@ -36,7 +36,7 @@ Before that I was part of the team that audited Zapier's AutomationBench. It had
       <a href="https://github.com/Surendra-4/rag-observatory#gh-dark-mode-only"><img src="assets/rag-observatory-dark.svg" width="100%" alt="A field of points with one gold query point joined to its four nearest neighbours."></a>
       <h3><a href="https://github.com/Surendra-4/rag-observatory">The RAG Observatory</a></h3>
       <p>A free site for learning RAG by using it. You load your own files and ask them questions, and it shows every step between a question and its answer.</p>
-      <p><a href="https://github.com/Surendra-4/rag-observatory"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://rag-observatory.vercel.app"><b>Live site</b></a></p>
+      <p><a href="https://github.com/Surendra-4/rag-observatory"><b>Code</b></a> &nbsp;·&nbsp; <a href="https://ragobservatory.com"><b>Live site</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://hushclerk.vercel.app#gh-light-mode-only"><img src="assets/hushclerk-light.svg" width="100%" alt="A ring holds five points and one gold point. No line joins them to the faint field of points outside the ring."></a>
